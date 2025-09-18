@@ -1,0 +1,16 @@
+# MATLAB & Simulink generated files
+*.asv
+*.autosave
+*.bak
+*.mex*
+*.rwd
+*.tmp
+*.orig
+
+# Simulink cache files
+*.slxc
+slprj/
+
+# Other common unnecessary files
+.DS_Store
+Thumbs.db
